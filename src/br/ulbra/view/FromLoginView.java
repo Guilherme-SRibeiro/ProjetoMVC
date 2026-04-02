@@ -110,7 +110,7 @@ public class FromLoginView extends javax.swing.JFrame {
 
         jTextField7.setText("Senha");
 
-        jButton1.setText("Entra");
+        jButton1.setText("entra");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
